@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import SmoothScrollProvider from "./components/SmoothScrollProvider";
 import CustomCursor from "./components/CustomCursor";
+import Grain from "./components/Grain";
+import Preloader from "./components/Preloader";
 
 export const metadata: Metadata = {
   title: "Magical Interiors by Mansi Pawar | Luxury Interior Design, Pune",

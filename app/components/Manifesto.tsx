@@ -17,13 +17,13 @@ export default function Manifesto() {
             if (spans && spans.length > 0) {
                 gsap.fromTo(
                     spans,
-                    { opacity: 0, y: 30 },
+                    { y: '100%', opacity: 0 },
                     {
+                        y: '0%',
                         opacity: 1,
-                        y: 0,
                         stagger: 0.12,
-                        duration: 1.2,
-                        ease: 'power3.out',
+                        duration: 1.4,
+                        ease: 'power4.out',
                         scrollTrigger: {
                             trigger: sectionRef.current,
                             start: 'top 75%',
@@ -78,8 +78,8 @@ export default function Manifesto() {
                 margin: '0 auto',
             }}
         >
-            <div style={{ marginBottom: '48px' }}>
-                <span className="manifest-line text-label" style={{ color: 'var(--text-secondary)', display: 'block', marginBottom: '48px', opacity: 0 }}>
+            <div style={{ marginBottom: '48px', overflow: 'hidden' }}>
+                <span className="manifest-line text-label" style={{ color: 'var(--text-secondary)', display: 'block', marginBottom: '48px' }}>
                     ✦ Our Philosophy
                 </span>
             </div>
@@ -93,43 +93,51 @@ export default function Manifesto() {
                     maxWidth: '900px',
                 }}
             >
-                <span className="manifest-line" style={{ display: 'block', marginBottom: '0.2em', opacity: 0 }}>
-                    Magical Interiors by Mansi Pawar is a Pune-based studio
+                <span style={{ display: 'block', marginBottom: '0.2em', overflow: 'hidden' }}>
+                    <span className="manifest-line" style={{ display: 'block' }}>
+                        Magical Interiors by Mansi Pawar is a Pune-based studio
+                    </span>
                 </span>
-                <span className="manifest-line" style={{ display: 'block', marginBottom: '0.2em', opacity: 0 }}>
-                    creating <em style={{ fontStyle: 'italic', color: 'var(--accent)' }}>timeless interior design</em> — curated with intention,
+                <span style={{ display: 'block', marginBottom: '0.2em', overflow: 'hidden' }}>
+                    <span className="manifest-line" style={{ display: 'block' }}>
+                        creating <em style={{ fontStyle: 'italic', color: 'var(--accent)' }}>timeless interior design</em> — curated with intention,
+                    </span>
                 </span>
-                <span className="manifest-line" style={{ display: 'block', marginBottom: '0.2em', opacity: 0 }}>
-                    built with craft, and inspired by a focus on{' '}
-                    <button
-                        ref={toggleRef}
-                        onClick={handleToggle}
-                        data-cursor
-                        style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '8px',
-                            fontFamily: 'var(--font-serif)',
-                            fontSize: 'inherit',
-                            fontStyle: 'italic',
-                            fontWeight: 500,
-                            color: 'var(--bg-primary)',
-                            background: 'var(--text-primary)',
-                            border: 'none',
-                            borderRadius: '100px',
-                            padding: '4px 20px 6px',
-                            lineHeight: 1.4,
-                            cursor: 'none',
-                            transition: 'background 0.3s',
-                        }}
-                        onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--accent)')}
-                        onMouseLeave={(e) => (e.currentTarget.style.background = 'var(--text-primary)')}
-                    >
-                        {isOpen ? 'less →' : 'the art of living well ↓'}
-                    </button>
+                <span style={{ display: 'block', marginBottom: '0.2em', overflow: 'hidden' }}>
+                    <span className="manifest-line" style={{ display: 'block' }}>
+                        built with craft, and inspired by a focus on{' '}
+                        <button
+                            ref={toggleRef}
+                            onClick={handleToggle}
+                            data-cursor
+                            style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: '8px',
+                                fontFamily: 'var(--font-serif)',
+                                fontSize: 'inherit',
+                                fontStyle: 'italic',
+                                fontWeight: 500,
+                                color: 'var(--bg-primary)',
+                                background: 'var(--text-primary)',
+                                border: 'none',
+                                borderRadius: '100px',
+                                padding: '4px 20px 6px',
+                                lineHeight: 1.4,
+                                cursor: 'none',
+                                transition: 'background 0.3s',
+                            }}
+                            onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--accent)')}
+                            onMouseLeave={(e) => (e.currentTarget.style.background = 'var(--text-primary)')}
+                        >
+                            {isOpen ? 'less →' : 'the art of living well ↓'}
+                        </button>
+                    </span>
                 </span>
-                <span className="manifest-line" style={{ display: 'block', marginBottom: '0.2em', opacity: 0 }}>
-                    — spaces that whisper luxury without raising their voice.
+                <span style={{ display: 'block', marginBottom: '0.2em', overflow: 'hidden' }}>
+                    <span className="manifest-line" style={{ display: 'block' }}>
+                        — spaces that whisper luxury without raising their voice.
+                    </span>
                 </span>
             </p>
 
