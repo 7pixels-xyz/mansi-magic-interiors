@@ -52,18 +52,19 @@ export default function TheFounder() {
     return (
         <section
             ref={sectionRef}
-            className="py-24 px-6 md:py-48 md:px-20"
+            className="mobile-pad mobile-pad-y-lg"
             style={{
                 position: 'relative',
+                padding: '200px 80px',
                 background: '#1A1A1A',
                 color: '#F7F5F0',
             }}
         >
-            <div className="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-10 items-center">
+            <div className="mobile-grid-1" style={{ maxWidth: '1400px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(12, 1fr)', gap: '40px', alignItems: 'center' }}>
 
                 {/* Image */}
-                <div className="md:col-span-5 order-1 md:order-1">
-                    <div ref={imgRef} className="w-full relative overflow-hidden" style={{ aspectRatio: '3/4' }}>
+                <div className="mobile-col-span-full" style={{ gridColumn: '1 / 6' }}>
+                    <div ref={imgRef} style={{ width: '100%', aspectRatio: '3/4', position: 'relative', overflow: 'hidden' }}>
                         <img
                             src="/images/project_cafe_1783138122322.png"
                             alt="Mansi Pawar"
@@ -78,9 +79,9 @@ export default function TheFounder() {
                 </div>
 
                 {/* Text Content */}
-                <div ref={textRef} className="md:col-start-7 md:col-span-6 md:pl-10 order-2 md:order-2 mt-8 md:mt-0">
-                    <div className="overflow-hidden mb-10">
-                        <h2 className="founder-line" style={{
+                <div ref={textRef} className="mobile-col-span-full mobile-no-pad" style={{ gridColumn: '7 / 13', paddingLeft: '40px' }}>
+                    <div style={{ overflow: 'hidden', marginBottom: '40px' }}>
+                        <h2 className="founder-line mobile-text-huge" style={{
                             fontFamily: 'var(--font-serif)',
                             fontSize: 'clamp(48px, 6vw, 100px)',
                             fontWeight: 400,
@@ -91,8 +92,9 @@ export default function TheFounder() {
                         </h2>
                     </div>
 
-                    <div className="overflow-hidden mb-6">
-                        <span className="founder-line block" style={{
+                    <div style={{ overflow: 'hidden', marginBottom: '24px' }}>
+                        <span className="founder-line" style={{
+                            display: 'block',
                             fontFamily: 'var(--font-sans)',
                             fontSize: '11px',
                             letterSpacing: '0.15em',
@@ -103,10 +105,10 @@ export default function TheFounder() {
                         </span>
                     </div>
 
-                    <div className="overflow-hidden mb-10">
+                    <div style={{ overflow: 'hidden', marginBottom: '40px' }}>
                         <p className="founder-line" style={{
                             fontFamily: 'var(--font-serif)',
-                            fontSize: 'clamp(20px, 2.5vw, 28px)',
+                            fontSize: '28px',
                             lineHeight: 1.4,
                             color: 'var(--accent)',
                             fontStyle: 'italic'
@@ -115,12 +117,13 @@ export default function TheFounder() {
                         </p>
                     </div>
 
-                    <div className="overflow-hidden">
-                        <p className="founder-line max-w-full md:max-w-[500px]" style={{
+                    <div style={{ overflow: 'hidden' }}>
+                        <p className="founder-line mobile-width-full" style={{
                             fontFamily: 'var(--font-sans)',
                             fontSize: '15px',
                             lineHeight: 1.6,
                             color: 'rgba(247,245,240,0.8)',
+                            maxWidth: '500px'
                         }}>
                             Trained in Milan and drawing heavily from Japanese Wabi-Sabi philosophies, Mansi established the studio to counter the excess of modern design. Her work is celebrated for its tactile richness, rigorous restraint, and deeply psychological approach to space planning.
                         </p>

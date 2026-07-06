@@ -97,6 +97,7 @@ export default function TheCraft() {
     return (
         <section
             ref={sectionRef}
+            className="mobile-pad mobile-pad-y-lg"
             style={{
                 position: 'relative',
                 padding: '160px 80px',
@@ -109,6 +110,7 @@ export default function TheCraft() {
                 {/* Title */}
                 <div style={{ marginBottom: '160px', textAlign: 'center' }}>
                     <h2
+                        className="mobile-text-large"
                         style={{
                             fontFamily: 'var(--font-serif)',
                             fontSize: 'clamp(40px, 5vw, 80px)',
@@ -121,10 +123,10 @@ export default function TheCraft() {
                 </div>
 
                 {/* Timeline Container */}
-                <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', gap: '160px' }}>
+                <div className="mobile-stack" style={{ position: 'relative', display: 'flex', flexDirection: 'column', gap: '160px' }}>
 
                     {/* Center Timeline Line */}
-                    <div style={{
+                    <div className="mobile-hide" style={{
                         position: 'absolute',
                         top: 0,
                         bottom: 0,
@@ -139,14 +141,14 @@ export default function TheCraft() {
                     {STEPS.map((step, idx) => {
                         const isEven = idx % 2 === 0;
                         return (
-                            <div key={idx} className="craft-step" style={{
+                            <div key={idx} className="craft-step mobile-grid-1" style={{
                                 display: 'grid',
                                 gridTemplateColumns: 'repeat(12, 1fr)',
                                 gap: '40px',
                                 alignItems: 'center'
                             }}>
                                 {/* Content */}
-                                <div style={{
+                                <div className="mobile-col-span-full mobile-text-left mobile-no-pad" style={{
                                     gridColumn: isEven ? '1 / 6' : '8 / 13',
                                     gridRow: 1,
                                     paddingRight: isEven ? '60px' : '0',
@@ -182,7 +184,7 @@ export default function TheCraft() {
                                 </div>
 
                                 {/* Image */}
-                                <div style={{
+                                <div className="mobile-col-span-full" style={{
                                     gridColumn: isEven ? '7 / 13' : '1 / 7',
                                     gridRow: 1,
                                     aspectRatio: '16/10',

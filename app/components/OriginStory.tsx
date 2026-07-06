@@ -55,20 +55,22 @@ export default function OriginStory() {
     return (
         <section
             ref={sectionRef}
-            className="px-6 py-24 md:px-20 md:py-48"
+            className="mobile-pad mobile-pad-y-lg"
             style={{
                 position: 'relative',
+                padding: '200px 80px',
                 background: '#1A1A1A',
                 color: '#F7F5F0',
                 maxWidth: '1400px',
                 margin: '0 auto',
             }}
         >
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-10">
+            <div className="mobile-grid-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(12, 1fr)', gap: '40px' }}>
 
                 {/* Huge Typographic Statement */}
-                <div className="md:col-span-9">
+                <div className="mobile-col-span-full" style={{ gridColumn: '1 / 10' }}>
                     <h2
+                        className="mobile-text-huge"
                         style={{
                             fontFamily: 'var(--font-serif)',
                             fontSize: 'clamp(48px, 7vw, 120px)',
@@ -77,38 +79,40 @@ export default function OriginStory() {
                             letterSpacing: '-0.02em',
                         }}
                     >
-                        <span className="block overflow-hidden">
-                            <span className="origin-line block">We find silence</span>
+                        <span style={{ display: 'block', overflow: 'hidden' }}>
+                            <span className="origin-line" style={{ display: 'block' }}>We find silence</span>
                         </span>
-                        <span className="block overflow-hidden">
-                            <span className="origin-line block">
+                        <span style={{ display: 'block', overflow: 'hidden' }}>
+                            <span className="origin-line" style={{ display: 'block' }}>
                                 in the <em style={{ fontStyle: 'italic', color: 'rgba(247,245,240,0.5)' }}>noise</em> of the city.
                             </span>
                         </span>
-                        <span className="block overflow-hidden">
-                            <span className="origin-line block">We build sanctuaries</span>
+                        <span style={{ display: 'block', overflow: 'hidden' }}>
+                            <span className="origin-line" style={{ display: 'block' }}>We build sanctuaries</span>
                         </span>
-                        <span className="block overflow-hidden">
-                            <span className="origin-line block">for the human spirit.</span>
+                        <span style={{ display: 'block', overflow: 'hidden' }}>
+                            <span className="origin-line" style={{ display: 'block' }}>for the human spirit.</span>
                         </span>
                     </h2>
                 </div>
 
                 {/* Sub-narrative block */}
-                <div className="md:col-start-7 md:col-span-5 mt-16 md:mt-24">
-                    <div className="origin-paragraph max-w-full md:max-w-[400px]">
-                        <span className="block mb-6" style={{
+                <div className="mobile-col-span-full" style={{ gridColumn: '7 / 12', marginTop: '100px' }}>
+                    <div className="origin-paragraph mobile-width-full" style={{ maxWidth: '400px' }}>
+                        <span style={{
+                            display: 'block',
                             fontFamily: 'var(--font-sans)',
                             fontSize: '11px',
                             letterSpacing: '0.15em',
                             textTransform: 'uppercase',
                             color: 'rgba(247,245,240,0.5)',
+                            marginBottom: '24px'
                         }}>
                             01 — The Origin
                         </span>
                         <p style={{
                             fontFamily: 'var(--font-serif)',
-                            fontSize: 'clamp(18px, 2vw, 22px)',
+                            fontSize: '22px',
                             lineHeight: 1.5,
                             color: '#F7F5F0',
                             opacity: 0.9
@@ -121,7 +125,12 @@ export default function OriginStory() {
             </div>
 
             {/* Decorative structural line */}
-            <div className="absolute bottom-0 left-6 right-6 md:left-20 md:right-20 h-px" style={{
+            <div className="mobile-no-pad" style={{
+                position: 'absolute',
+                bottom: 0,
+                left: '80px',
+                right: '80px',
+                height: '1px',
                 background: 'rgba(247,245,240,0.1)'
             }} />
         </section>

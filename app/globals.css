@@ -178,3 +178,83 @@ video {
   will-change: transform;
   transform: translateZ(0);
 }
+
+/* =========================================
+   STRICT MOBILE OVERRIDES (max-width: 768px)
+   Safely overrides inline styles via !important
+   ========================================= */
+@media (max-width: 768px) {
+
+  /* Layout & Spacing */
+  .mobile-pad {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .mobile-pad-y {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+  }
+
+  .mobile-pad-y-lg {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+  }
+
+  .mobile-no-pad {
+    padding: 0 !important;
+  }
+
+  /* Structure */
+  .mobile-stack {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 40px !important;
+    height: auto !important;
+  }
+
+  .mobile-grid-1 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .mobile-col-span-full {
+    grid-column: 1 / -1 !important;
+  }
+
+  .mobile-hide {
+    display: none !important;
+  }
+
+  /* Header */
+  .mobile-header-nav {
+    display: none !important;
+  }
+
+  .mobile-header-logo {
+    font-size: 16px !important;
+  }
+
+  .mobile-header {
+    padding: 20px 24px !important;
+  }
+
+  /* Specific adjustments */
+  .mobile-text-huge {
+    font-size: clamp(40px, 12vw, 80px) !important;
+    line-height: 1.1 !important;
+  }
+
+  .mobile-text-large {
+    font-size: clamp(28px, 8vw, 50px) !important;
+    line-height: 1.2 !important;
+  }
+
+  .mobile-width-full {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .mobile-text-left {
+    text-align: left !important;
+  }
+}

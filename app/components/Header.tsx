@@ -22,6 +22,7 @@ export default function Header() {
     return (
         <header
             ref={headerRef}
+            className="mobile-header"
             style={{
                 position: 'fixed',
                 top: 0,
@@ -38,7 +39,7 @@ export default function Header() {
         >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', maxWidth: '1000px', position: 'relative' }}>
                 {/* Left: Nav Links */}
-                <nav style={{ display: 'flex', gap: '40px', pointerEvents: 'auto' }}>
+                <nav className="mobile-header-nav" style={{ display: 'flex', gap: '40px', pointerEvents: 'auto' }}>
                     <Link
                         href="/"
                         data-cursor
@@ -81,6 +82,7 @@ export default function Header() {
                 <Link
                     href="/"
                     data-cursor
+                    className="mobile-header-logo"
                     style={{
                         position: 'absolute',
                         left: '50%',

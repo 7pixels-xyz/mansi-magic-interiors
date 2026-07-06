@@ -98,7 +98,7 @@ export default function Services() {
     }, []);
 
     return (
-        <section ref={sectionRef} id="work" style={{ padding: '120px 80px', background: 'var(--bg-secondary)', position: 'relative', overflow: 'hidden' }}>
+        <section ref={sectionRef} id="work" className="mobile-pad mobile-pad-y-lg" style={{ padding: '120px 80px', background: 'var(--bg-secondary)', position: 'relative', overflow: 'hidden' }}>
             <div className="services-label" style={{ fontFamily: 'var(--font-sans)', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--text-secondary)', marginBottom: '80px', opacity: 0 }}>
                 ✦ What We Do
             </div>
@@ -106,7 +106,7 @@ export default function Services() {
                 {SERVICES.map((service, i) => (
                     <div
                         key={service.title}
-                        className="service-item"
+                        className="service-item mobile-grid-1"
                         onMouseEnter={() => setActiveIndex(i)}
                         onMouseLeave={() => setActiveIndex(null)}
                         data-cursor
@@ -114,11 +114,11 @@ export default function Services() {
                     >
                         <div style={{ display: 'flex', alignItems: 'baseline', gap: '32px' }}>
                             <span style={{ fontFamily: 'var(--font-sans)', fontSize: '11px', letterSpacing: '0.15em', color: 'var(--text-secondary)', minWidth: '32px' }}>0{i + 1}</span>
-                            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(48px, 8vw, 112px)', fontWeight: 400, lineHeight: 1, color: activeIndex === null ? 'var(--text-primary)' : activeIndex === i ? 'var(--text-primary)' : 'rgba(26,26,26,0.2)', transition: 'color 0.4s ease', letterSpacing: '-0.02em' }}>
+                            <h3 className="mobile-text-large" style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(48px, 8vw, 112px)', fontWeight: 400, lineHeight: 1, color: activeIndex === null ? 'var(--text-primary)' : activeIndex === i ? 'var(--text-primary)' : 'rgba(26,26,26,0.2)', transition: 'color 0.4s ease', letterSpacing: '-0.02em' }}>
                                 {service.title}
                             </h3>
                         </div>
-                        <p style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', color: 'var(--text-secondary)', maxWidth: '280px', lineHeight: 1.6, opacity: activeIndex === i ? 1 : 0, transform: activeIndex === i ? 'translateY(0)' : 'translateY(10px)', transition: 'opacity 0.4s ease, transform 0.4s ease' }}>
+                        <p className="mobile-width-full mobile-text-left" style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', color: 'var(--text-secondary)', maxWidth: '280px', lineHeight: 1.6, opacity: activeIndex === i ? 1 : 0, transform: activeIndex === i ? 'translateY(0)' : 'translateY(10px)', transition: 'opacity 0.4s ease, transform 0.4s ease' }}>
                             {service.desc}
                         </p>
                     </div>
@@ -126,6 +126,7 @@ export default function Services() {
                 <div style={{ borderTop: '1px solid rgba(26,26,26,0.1)' }} />
                 {activeIndex !== null && (
                     <motion.div
+                        className="mobile-hide"
                         style={{
                             x: springX,
                             y: springY,

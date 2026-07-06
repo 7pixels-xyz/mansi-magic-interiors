@@ -79,6 +79,7 @@ export default function Footer() {
     return (
         <footer
             ref={sectionRef}
+            className="mobile-pad mobile-pad-y-lg mobile-stack"
             style={{
                 position: 'relative',
                 height: '100vh',
@@ -90,7 +91,7 @@ export default function Footer() {
             }}
         >
             {/* Background Image Layer */}
-            <div style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none', overflow: 'hidden' }}>
+            <div className="mobile-width-full" style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none', overflow: 'hidden' }}>
                 <img
                     ref={bgRef}
                     src={FOOTER_BG}
@@ -117,6 +118,7 @@ export default function Footer() {
 
             {/* Top Links Content */}
             <div
+                className="mobile-grid-1 mobile-no-pad"
                 style={{
                     position: 'relative',
                     zIndex: 1,
@@ -158,9 +160,10 @@ export default function Footer() {
             </div>
 
             {/* Massive Typographic Anchor */}
-            <div style={{ position: 'relative', zIndex: 1, padding: '0 40px 20px', textAlign: 'center', pointerEvents: 'none' }}>
+            <div className="mobile-no-pad" style={{ position: 'relative', zIndex: 1, padding: '0 40px 20px', textAlign: 'center', pointerEvents: 'none' }}>
                 <div
                     ref={textRef}
+                    className="mobile-text-huge"
                     style={{
                         fontFamily: 'var(--font-serif)',
                         fontSize: 'clamp(80px, 15vw, 260px)',
@@ -174,7 +177,7 @@ export default function Footer() {
                 >
                     MANSI PAWAR
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--font-sans)', fontSize: '10px', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(247,245,240,0.4)', marginTop: '20px', padding: '0 40px' }}>
+                <div className="mobile-stack" style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--font-sans)', fontSize: '10px', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(247,245,240,0.4)', marginTop: '20px', padding: '0 40px' }}>
                     <span>© {new Date().getFullYear()} Magical Interiors</span>
                     <span>Designed with Intention</span>
                 </div>

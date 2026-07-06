@@ -71,6 +71,7 @@ export default function Manifesto() {
         <section
             ref={sectionRef}
             id="studio"
+            className="mobile-pad mobile-pad-y-lg"
             style={{
                 padding: '160px 80px',
                 background: 'var(--bg-primary)',
@@ -143,7 +144,7 @@ export default function Manifesto() {
 
             {/* Toggle grid */}
             <div ref={gridRef} style={{ height: 0, overflow: 'hidden', marginTop: '60px' }}>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
+                <div className="mobile-grid-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
                     {images.map((item, i) => (
                         <div
                             key={i}
